@@ -1,0 +1,14 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h2 {
+  margin-bottom: 30px;
+}
+
+blockquote {
+  font-style: italic;
+  padding: 10px;
+  border-left: 5px solid #007bff;
+  background-color: #f8f9fa;
+}
